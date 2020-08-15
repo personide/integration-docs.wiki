@@ -159,7 +159,7 @@ The personide placement identifier, either default or custom
 | event.event | event.targetEntityType | event.entityType |
 | --- | --- | --- |
 | `view` | Any valid entity types | `user` | 
-| `add-to-cart`, `remove-from-cart` | `item` | 'user' |
+| `add-to-cart`, `remove-from-cart` | `item` | `user` |
 | `purchase` | `cart` | `user` |
 | `$set`, `$delete` | Not required | `item`, `user` |
 
