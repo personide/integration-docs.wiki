@@ -104,8 +104,9 @@ Accepted Values
 **For $ events:** `user`, `item`
 
 #### `event.targetEntityId`: `String`
-Required if `event.targetEntityType` is set
 Corresponding identifier for `targetEntityType`
+
+Required if `event.targetEntityType` is set
 
 #### `event.referrer`: `String`
 Page Referrer URL
