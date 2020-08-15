@@ -169,6 +169,8 @@ targetEntityType not required
 
 ### Product Properties
 
+In supported platforms like WooCommerce and Magento, data can be sent as is without converting to following standard format.
+
 As passed to `event.properties`
 
 `id`
