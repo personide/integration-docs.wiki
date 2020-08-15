@@ -202,19 +202,3 @@ Direct permanent url to single product page
 
 `image_url`
 Primary image permanent url
-
-
-### Order Properties
-
-As passed to `event.properties`
-
-`customer_id`
-Unique customer id within the store
-
-`city`
-
-`state`
-
-`country`
-
-`currency`
