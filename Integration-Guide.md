@@ -81,40 +81,41 @@ Events can be sent to Personide
 ## Implicit Method
 Personide Connect upon page loading, dispatches the events from global `personide_events` object.
 
-## Events Object
+## Events Modeling
 
-### event: Object
+### `event`: `Object`
 
-#### event.event: String
+#### `event.event`: `String`
 Accepted Values
 `$set` `$delete` `view` `add-to-cart` `remove-from-cart` `purchase` 
 
-#### event.entityType: String
+#### `event.entityType`: `String`
 Accepted Values
 `user` `item`
 
-#### event.entityId: String
+#### `event.entityId`: `String`
 Set implicitly when `entityType`: user
 
-#### event.targetEntityType: String
+#### `event.targetEntityType`: `String`
 Not required for `$set` and `$delete` events
 
 Accepted Values
 **For view event:** One of the valid page types
-**For other events:** `user`, `item`
+**For $ events:** `user`, `item`
 
-#### event.targetEntityId: String
+#### `event.targetEntityId`: `String`
 Required if `event.targetEntityType` is set
 Corresponding identifier for `targetEntityType`
 
-#### event.referrer: String
+#### `event.referrer`: `String`
 Page Referrer URL
+Set implicitly
 
-#### event.utm: Object
+#### `event.utm`: `Object`
 All available utm query parameters
 
-#### event.properties: Object
-##### When event.event: `add-to-cart`
+#### `event.properties`: `Object`
+##### When `event.event`: `add-to-cart`
 ``` javascript
 {
 	quantity: String
@@ -158,7 +159,7 @@ The personide placement identifier, either default or custom
 
 | event.event | event.targetEntityType | event.entityType |
 | --- | --- | --- |
-| `view` | Any valid entity types | `user` | 
+| `view` | A valid page type | `user` |
 | `add-to-cart`, `remove-from-cart` | `item` | `user` |
 | `purchase` | `cart` | `user` |
 | `$set`, `$delete` | Not required | `item`, `user` |
