@@ -109,6 +109,7 @@ Corresponding identifier for `targetEntityType`
 
 #### `event.referrer`: `String`
 Page Referrer URL
+
 Set implicitly
 
 #### `event.utm`: `Object`
