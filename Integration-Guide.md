@@ -122,7 +122,7 @@ All available utm query parameters
 	quantity: String
 }
 ```
-##### When event.event: `purchase`
+##### When `event.event`: `purchase`
 ``` javascript
 {
     items: [{
@@ -138,27 +138,27 @@ All available utm query parameters
 }
 ```
 
-#### event.meta: Object
+#### `event.meta`: `Object`
 
-Note: Personide Connect sets meta property automatically if personide query parameter is set in url
+> Note: Personide Connect sets meta property automatically if personide query parameter is set in url
 
-##### page: String
+##### `page`: `String`
 A valid page name
-##### strategy: String
+##### `strategy`: `String`
 A valid strategy name
-##### container: String
+##### `container`: `String`
 The personide element / container that referred the target product 
 
 Accepted values
 `hotslot`, `emailbox`
 
-##### placement: String
+##### `placement`: `String`
 The personide placement identifier, either default or custom
 
 
 ### `event` and `targetEntityType` valid combinations
 
-| event.event | event.targetEntityType | event.entityType |
+| `event.event` | `event.targetEntityType` | `event.entityType` |
 | --- | --- | --- |
 | `view` | A valid page type | `user` |
 | `add-to-cart`, `remove-from-cart` | `item` | `user` |
