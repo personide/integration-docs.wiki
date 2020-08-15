@@ -75,8 +75,8 @@ Category name if on category page
 ## Explicit Methods
 Events can be sent to Personide
 
-1. Using Personide Connect `dispatch` method. [View Specs](#)
-2. Using direct API calls to personide event server [View Docs](#)
+1. Using Personide Connect JS `dispatch` method
+2. Using direct API calls to Personide Connect server
 
 ## Implicit Method
 Personide Connect upon page loading, dispatches the events from global `personide_events` object.
