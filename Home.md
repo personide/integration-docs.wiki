@@ -21,3 +21,6 @@ Connect JS Library is capable of implicitly picking some information from person
 - Cart data
 - Logged-in User Data
 - Page Type (required)
+
+
+### [View Integration Guide](https://github.com/personide/integration-docs/wiki/Integration-Guide)
