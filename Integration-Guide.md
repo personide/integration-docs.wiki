@@ -9,13 +9,13 @@ Steps
 
 Every page should load Personide Connect JS script.
 
-```
+``` html
 <script type='text/javascript' async src="//connect.personide.com/lib/js/$store_id"></script>
 ```
 
 Personide Connect JS loads certain set of information from template HTML tags in following format on every page related to store.
 
-```
+``` html
 <div class="personide_$key" style="display: none\">$value</div>
 ```
 
@@ -115,15 +115,15 @@ All available utm query parameters
 
 #### event.properties: Object
 ##### When event.event: `add-to-cart`
-```javascript
+``` javascript
 {
 	quantity: String
 }
 ```
 ##### When event.event: `purchase`
-```javascript
+``` javascript
 {
-	items: [{
+    items: [{
         id: String,
         variation_id: String,
         categories: Array,
