@@ -154,22 +154,14 @@ Accepted values
 The personide placement identifier, either default or custom
 
 
+### `event` and `targetEntityType` valid combinations
 
-### event.event <---> event.targetEntityType
-
-#### `view`
-All accepted values
-
-#### `add-to-cart`, `remove-from-cart`
-`item`
-
-#### `purchase`
-`cart`
-
-#### `$set`, `$delete`
-targetEntityType not required
-**entityType**: `item`
-
+| event.event | event.targetEntityType | event.entityType |
+| --- | --- | --- |
+| `view` | Any valid entity types | `user` | 
+| `add-to-cart`, `remove-from-cart` | `item` | 'user' |
+| `purchase` | `cart` | `user` |
+| `$set`, `$delete` | Not required | `item`, `user` |
 
 ## 3. Synchronize Products
 
