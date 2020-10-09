@@ -73,16 +73,26 @@ Category name if on category page
 Tag names if available in context
 
 
-# 2. Inject global personide events object
+# 2. Inject personide connect api methods for tracking events
 
-## Explicit Methods
+## Methods
 Events can be sent to Personide
 
+1. Using Personide Connect JS API event methods
 1. Using Personide Connect JS `dispatch` method
 2. Using direct API calls to Personide Connect server
 
 ## Implicit Method
-Personide Connect upon page loading, dispatches the events from global `personide_events` object.
+
+Personide Connect JS upon page loading, dispatches the page view event.
+
+### Cart Event
+
+`createCartEvent(type)` where type is either `add` or `remove`
+
+### Purchase Event
+
+`createPurchaseEvent(cartDetails)` where cartDetails is as per purchase event's `properties` example following.
 
 ## Events Modeling
 
