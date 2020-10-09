@@ -69,6 +69,9 @@ Product id if on product page
 `category_name`
 Category name if on category page
 
+`tag_name`
+Tag names if available in context
+
 
 # 2. Inject global personide events object
 
